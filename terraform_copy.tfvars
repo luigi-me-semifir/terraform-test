@@ -1,0 +1,11 @@
+aws_region           = "eu-west-3"
+project_name         = "my-first-vpc"
+environment          = "dev"
+owner                = "John Doe"
+vpc_cidr             = "10.0.0.0/16"
+public_subnet_cidr   = "10.0.1.0/24"
+private_subnet_cidr  = "10.0.2.0/24"
+instance_type      = "t2.micro"
+root_volume_size   = 8
+ssh_public_key     = "ssh-rsa <clé ssh public>"
+allowed_ssh_cidr   = ["0.0.0.0/0"]  # Remplacer par votre IP en prod
